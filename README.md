@@ -9,6 +9,12 @@
 
 Make sure to remove my name from license pls and thank u.
 
+### Setup
+- Update source repo in /.changeset/config.json`
+- Change all instances of convex-env to your package name
+- Let github actions open pr's in the repo settings
+- Put NPM_TOKEN in github secrets
+
 ### Installation
 
 ```
