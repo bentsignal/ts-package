@@ -10,10 +10,11 @@
 Make sure to remove my name from license pls and thank u.
 
 ### Setup
+
 - Update source repo in /.changeset/config.json`
 - Change all instances of convex-env to your package name
-- Let github actions open pr's in the repo settings
-- Put NPM_TOKEN in github secrets
+- Let github actions open pr's in the repo settings (GH repo -> settings -> actions -> general -> **Allow GitHub Actions to create and approve pull requests**)
+- First publish to npm via cli locally, then set up trusted publishing in the npm settings page for the package
 
 ### Installation
 
